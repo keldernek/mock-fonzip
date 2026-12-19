@@ -8,7 +8,7 @@ This project is not affiliated with or endorsed by Fonzip. It is a test double f
 
 ## Run the mock
 
-The mock needs [Bun](https://bun.sh) 1.4.4 or later.
+The mock needs [Bun](https://bun.sh) 1.5.0 or later.
 
 ```sh
 bun install
